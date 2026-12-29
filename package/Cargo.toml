@@ -11,22 +11,9 @@ readme = "README.md"
 homepage = "https://github.com/alpheusday/dotenv_plus.rs"
 repository = "https://github.com/alpheusday/dotenv_plus.rs"
 license = "MIT"
-keywords = [
-    "dotenv_plus",
-    "dotenv",
-    "env",
-    "solution",
-    "util",
-]
-categories = [
-    "config",
-    "filesystem"
-]
-include = [
-    "src/*", 
-    "Cargo.toml",
-    "README.md",
-]
+keywords = ["dotenv_plus", "dotenv", "env", "solution", "util"]
+categories = ["config", "filesystem"]
+include = ["src/*", "Cargo.toml", "README.md"]
 
 [dependencies]
 dotenvy = "~0.15.7"

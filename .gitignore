@@ -5,5 +5,8 @@ __MACOSX/
 # Builds
 target/
 
+# Dependencies
+node_modules/
+
 # Logs
 *.log
