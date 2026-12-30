@@ -1,9 +1,6 @@
 [workspace]
 resolver = "2"
-members = [
-    "package",
-    "tests",
-]
+members = ["package", "tests"]
 
 [workspace.dependencies]
 dotenv_plus = { path = "./package" }

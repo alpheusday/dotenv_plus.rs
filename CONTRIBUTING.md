@@ -10,12 +10,14 @@ This is a guideline for contributing to Dotenv+.
 
 Please install the following dependencies:
 
-| Dependencies                                   | Description                            |
-| ---------------------------------------------- | -------------------------------------- |
-| [Rust](https://rust-lang.org/) 1.85.0          | Programming language                   |
-| [just](https://just.systems)                   | Command runner                         |
-| [ls-lint](https://ls-lint.org/)                | Linting tool for directories and files |
-| [typos-cli](https://github.com/crate-ci/typos) | Spell checker                          |
+| Dependencies                                           | Description                            |
+| ------------------------------------------------------ | -------------------------------------- |
+| [Rust](https://rust-lang.org/) 1.85.0                  | Programming language                   |
+| [just](https://just.systems)                           | Command runner                         |
+| [ls-lint](https://ls-lint.org/)                        | Linting tool for directories and files |
+| [typos-cli](https://github.com/crate-ci/typos)         | Spell checker                          |
+| [Node.js](https://nodejs.org/) ^20.19.0 \|\| >=22.12.0 | JavaScript runtime                     |
+| [pnpm](https://pnpm.io/)                               | Package manager                        |
 
 ## Commands
 
@@ -39,11 +41,19 @@ just lint
 
 ### Formatting
 
-This command will format the code.
+Before you format the code, install the Node.js dependencies. Run `pnpm install` or `just i`:
+
+```sh
+just i
+```
+
+Then, format the code:
 
 ```sh
 just fmt
 ```
+
+This command runs `cargo fmt` and Oxfmt.
 
 ### Testing
 
