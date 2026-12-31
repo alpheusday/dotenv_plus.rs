@@ -30,13 +30,13 @@ jobs:
                       code: stable
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
 
             - name: Install just
-              uses: extractions/setup-just@v3
+              uses: extractions/setup-just@v4
 
             - name: Setup Rust
-              uses: actions-rust-lang/setup-rust-toolchain@v1
+              uses: actions-rust-lang/setup-rust-toolchain@v2
               with:
                   toolchain: ${{ matrix.rust.code }}
 
