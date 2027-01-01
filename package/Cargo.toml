@@ -8,7 +8,6 @@ description = """
 A dotenv solution for Rust
 """
 readme = "README.md"
-homepage = "https://github.com/alpheusday/dotenv_plus.rs"
 repository = "https://github.com/alpheusday/dotenv_plus.rs"
 license = "MIT"
 keywords = ["dotenv_plus", "dotenv", "env", "solution", "util"]
